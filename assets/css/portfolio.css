@@ -2,3 +2,16 @@
 .skip-link{position:absolute;left:16px;top:-60px;z-index:100;padding:10px 14px;background:var(--text);color:var(--bg);border-radius:8px;font-size:13px;font-weight:700}.skip-link:focus{top:12px}
 :focus-visible{outline:2px solid var(--accent2);outline-offset:4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* DocuMind project card */
+.art-documind{background:radial-gradient(circle at 50% 52%,#344c80,#17223e 70%);isolation:isolate}
+.documind-visual{width:150px;height:140px;position:relative;display:grid;place-items:center}
+.doc-sheet{position:absolute;width:82px;height:108px;border:1px solid #aebdff88;border-radius:9px;background:linear-gradient(145deg,#f0f3ff,#cbd6f4);box-shadow:0 18px 35px #07101f88}
+.doc-sheet-back{transform:translate(19px,-8px) rotate(12deg);opacity:.55}
+.doc-sheet-front{transform:translate(-8px,4px) rotate(-7deg);padding:19px 11px;display:flex;flex-direction:column;gap:8px}
+.doc-sheet-front i{height:5px;border-radius:5px;background:#8295c9;width:90%}
+.doc-sheet-front i:nth-child(2){width:68%}
+.doc-sheet-front i:nth-child(3){width:78%}
+.doc-sheet-front b{position:absolute;right:10px;bottom:9px;color:#5268a6;font:700 17px var(--display)}
+.documind-orbit{position:absolute;width:132px;height:132px;border:1px solid #8b9cff66;border-radius:50%;border-style:dashed}
+.project-coming-soon{min-height:0!important;margin:2px 0 0!important;color:var(--accent2)!important;font-size:11px!important}
