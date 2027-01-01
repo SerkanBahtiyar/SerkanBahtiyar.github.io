@@ -32,3 +32,13 @@
 /* HandoverIQ cover image */
 .art-handover{background:#08172e}
 .handover-cover{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+
+
+/* Software portfolio QR block */
+.portfolio-qr{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:12px;padding:24px 28px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,#121d33,#10182a)}
+.portfolio-qr-copy{max-width:560px}
+.portfolio-qr-copy h3{font:600 22px var(--display);margin:10px 0}
+.portfolio-qr-copy p{color:var(--muted);font-size:12px;line-height:1.8;margin:0 0 12px}
+.portfolio-qr-code{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:9px;padding:12px;background:#fff;border-radius:10px;color:#26324a;font-size:8px;font-weight:700;letter-spacing:1px}
+.portfolio-qr-code img{display:block;width:150px;height:150px}
+@media(max-width:700px){.portfolio-qr{flex-direction:column;align-items:flex-start;padding:20px}.portfolio-qr-code{align-self:center}}
